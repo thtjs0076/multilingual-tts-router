@@ -1,0 +1,47 @@
+{
+  "input_text": "good morning, welcome!",
+  "sentence_language": "English",
+  "sentence_confidence": 0.5637644628683726,
+  "locale": "en-US",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "good",
+      "predicted_language": "English",
+      "confidence": 0.3281099498271942,
+      "probabilities": {
+        "English": 0.3281099498271942,
+        "Spanish": 0.18077749013900757,
+        "Finnish": 0.11317267268896103,
+        "Dutch": 0.19655846059322357,
+        "Polish": 0.18138137459754944
+      }
+    },
+    {
+      "token": "morning",
+      "predicted_language": "English",
+      "confidence": 0.7269898653030396,
+      "probabilities": {
+        "English": 0.7269898653030396,
+        "Spanish": 0.018617186695337296,
+        "Finnish": 0.019999366253614426,
+        "Dutch": 0.16882644593715668,
+        "Polish": 0.06556714326143265
+      }
+    },
+    {
+      "token": "welcome",
+      "predicted_language": "English",
+      "confidence": 0.636193573474884,
+      "probabilities": {
+        "English": 0.636193573474884,
+        "Spanish": 0.20380374789237976,
+        "Finnish": 0.020572206005454063,
+        "Dutch": 0.08777894824743271,
+        "Polish": 0.05165153369307518
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\">good morning welcome</voice></speak>"
+}

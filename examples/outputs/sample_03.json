@@ -1,0 +1,35 @@
+{
+  "input_text": "tervetuloa projektiin",
+  "sentence_language": "Finnish",
+  "sentence_confidence": 0.9121651947498322,
+  "locale": "fi-FI",
+  "recommended_voice": "fi-FI-NooraNeural",
+  "fallback_used": false,
+  "tokens": [
+    {
+      "token": "tervetuloa",
+      "predicted_language": "Finnish",
+      "confidence": 0.8809314370155334,
+      "probabilities": {
+        "English": 0.010109035298228264,
+        "Spanish": 0.06287071853876114,
+        "Finnish": 0.8809314370155334,
+        "Dutch": 0.01907794550061226,
+        "Polish": 0.027010835707187653
+      }
+    },
+    {
+      "token": "projektiin",
+      "predicted_language": "Finnish",
+      "confidence": 0.9433989524841309,
+      "probabilities": {
+        "English": 0.0026043965481221676,
+        "Spanish": 0.002942742547020316,
+        "Finnish": 0.9433989524841309,
+        "Dutch": 0.02243807539343834,
+        "Polish": 0.028615804389119148
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"fi-FI\"><voice name=\"fi-FI-NooraNeural\">tervetuloa projektiin</voice></speak>"
+}

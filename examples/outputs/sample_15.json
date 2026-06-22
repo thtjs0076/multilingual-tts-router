@@ -1,0 +1,47 @@
+{
+  "input_text": "simple routing example",
+  "sentence_language": "English",
+  "sentence_confidence": 0.5899551014105479,
+  "locale": "en-US",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "simple",
+      "predicted_language": "English",
+      "confidence": 0.47223931550979614,
+      "probabilities": {
+        "English": 0.47223931550979614,
+        "Spanish": 0.220525860786438,
+        "Finnish": 0.09277889877557755,
+        "Dutch": 0.15240329504013062,
+        "Polish": 0.06205257773399353
+      }
+    },
+    {
+      "token": "routing",
+      "predicted_language": "English",
+      "confidence": 0.4305364191532135,
+      "probabilities": {
+        "English": 0.4305364191532135,
+        "Spanish": 0.011515775695443153,
+        "Finnish": 0.12985646724700928,
+        "Dutch": 0.4110807478427887,
+        "Polish": 0.01701059192419052
+      }
+    },
+    {
+      "token": "example",
+      "predicted_language": "English",
+      "confidence": 0.867089569568634,
+      "probabilities": {
+        "English": 0.867089569568634,
+        "Spanish": 0.029499879106879234,
+        "Finnish": 0.0052302987314760685,
+        "Dutch": 0.09583531320095062,
+        "Polish": 0.0023449917789548635
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\">simple routing example</voice></speak>"
+}

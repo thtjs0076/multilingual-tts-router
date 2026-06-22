@@ -1,0 +1,47 @@
+{
+  "input_text": "witaj w projekcie",
+  "sentence_language": "Spanish",
+  "sentence_confidence": 0.512588103612264,
+  "locale": "es-ES",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "witaj",
+      "predicted_language": "Spanish",
+      "confidence": 0.35041603446006775,
+      "probabilities": {
+        "English": 0.2207256704568863,
+        "Spanish": 0.35041603446006775,
+        "Finnish": 0.11640849709510803,
+        "Dutch": 0.08810218423604965,
+        "Polish": 0.22434763610363007
+      }
+    },
+    {
+      "token": "w",
+      "predicted_language": "English",
+      "confidence": 0.44507309794425964,
+      "probabilities": {
+        "English": 0.44507309794425964,
+        "Spanish": 0.18713811039924622,
+        "Finnish": 0.06675998866558075,
+        "Dutch": 0.13139814138412476,
+        "Polish": 0.16963064670562744
+      }
+    },
+    {
+      "token": "projekcie",
+      "predicted_language": "Polish",
+      "confidence": 0.7422751784324646,
+      "probabilities": {
+        "English": 0.08671300113201141,
+        "Spanish": 0.06672404706478119,
+        "Finnish": 0.016602803021669388,
+        "Dutch": 0.08768491446971893,
+        "Polish": 0.7422751784324646
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\"><voice name=\"en-US-AvaMultilingualNeural\">witaj <lang xml:lang=\"en-US\">w</lang> <lang xml:lang=\"pl-PL\">projekcie</lang></voice></speak>"
+}

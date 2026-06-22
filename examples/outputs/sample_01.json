@@ -1,0 +1,59 @@
+{
+  "input_text": "welcome to my project",
+  "sentence_language": "English",
+  "sentence_confidence": 0.47710423916578293,
+  "locale": "en-US",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "welcome",
+      "predicted_language": "English",
+      "confidence": 0.636193573474884,
+      "probabilities": {
+        "English": 0.636193573474884,
+        "Spanish": 0.20380374789237976,
+        "Finnish": 0.020572206005454063,
+        "Dutch": 0.08777894824743271,
+        "Polish": 0.05165153369307518
+      }
+    },
+    {
+      "token": "to",
+      "predicted_language": "Spanish",
+      "confidence": 0.31281808018684387,
+      "probabilities": {
+        "English": 0.1907348483800888,
+        "Spanish": 0.31281808018684387,
+        "Finnish": 0.17146869003772736,
+        "Dutch": 0.16125929355621338,
+        "Polish": 0.16371899843215942
+      }
+    },
+    {
+      "token": "my",
+      "predicted_language": "English",
+      "confidence": 0.4595734477043152,
+      "probabilities": {
+        "English": 0.4595734477043152,
+        "Spanish": 0.10982879996299744,
+        "Finnish": 0.10279812663793564,
+        "Dutch": 0.10174540430307388,
+        "Polish": 0.22605425119400024
+      }
+    },
+    {
+      "token": "project",
+      "predicted_language": "English",
+      "confidence": 0.4998318552970886,
+      "probabilities": {
+        "English": 0.4998318552970886,
+        "Spanish": 0.1840207576751709,
+        "Finnish": 0.08962675929069519,
+        "Dutch": 0.15336020290851593,
+        "Polish": 0.07316042482852936
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\">welcome <lang xml:lang=\"es-ES\">to</lang> my project</voice></speak>"
+}

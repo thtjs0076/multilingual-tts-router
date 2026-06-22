@@ -1,0 +1,47 @@
+{
+  "input_text": "dzień dobry, witaj",
+  "sentence_language": "Polish",
+  "sentence_confidence": 0.6725975573062897,
+  "locale": "pl-PL",
+  "recommended_voice": "pl-PL-ZofiaNeural",
+  "fallback_used": false,
+  "tokens": [
+    {
+      "token": "dzień",
+      "predicted_language": "Polish",
+      "confidence": 0.9464268684387207,
+      "probabilities": {
+        "English": 0.01911110244691372,
+        "Spanish": 0.019570540636777878,
+        "Finnish": 0.0008576607797294855,
+        "Dutch": 0.014033886604011059,
+        "Polish": 0.9464268684387207
+      }
+    },
+    {
+      "token": "dobry",
+      "predicted_language": "English",
+      "confidence": 0.7209497690200806,
+      "probabilities": {
+        "English": 0.7209497690200806,
+        "Spanish": 0.1301950067281723,
+        "Finnish": 0.011492514051496983,
+        "Dutch": 0.03318379074335098,
+        "Polish": 0.10417889803647995
+      }
+    },
+    {
+      "token": "witaj",
+      "predicted_language": "Spanish",
+      "confidence": 0.35041603446006775,
+      "probabilities": {
+        "English": 0.2207256704568863,
+        "Spanish": 0.35041603446006775,
+        "Finnish": 0.11640849709510803,
+        "Dutch": 0.08810218423604965,
+        "Polish": 0.22434763610363007
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"pl-PL\"><voice name=\"pl-PL-ZofiaNeural\">dzień <lang xml:lang=\"en-US\">dobry</lang> <lang xml:lang=\"es-ES\">witaj</lang></voice></speak>"
+}

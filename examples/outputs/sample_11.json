@@ -1,0 +1,59 @@
+{
+  "input_text": "english spanish mixed welcome",
+  "sentence_language": "English",
+  "sentence_confidence": 0.6343176737427711,
+  "locale": "en-US",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": false,
+  "tokens": [
+    {
+      "token": "english",
+      "predicted_language": "English",
+      "confidence": 0.7039996385574341,
+      "probabilities": {
+        "English": 0.7039996385574341,
+        "Spanish": 0.04767128452658653,
+        "Finnish": 0.04107164964079857,
+        "Dutch": 0.18312308192253113,
+        "Polish": 0.024134349077939987
+      }
+    },
+    {
+      "token": "spanish",
+      "predicted_language": "English",
+      "confidence": 0.4320252239704132,
+      "probabilities": {
+        "English": 0.4320252239704132,
+        "Spanish": 0.05803001672029495,
+        "Finnish": 0.08655546605587006,
+        "Dutch": 0.20929595828056335,
+        "Polish": 0.2140934020280838
+      }
+    },
+    {
+      "token": "mixed",
+      "predicted_language": "English",
+      "confidence": 0.7650522589683533,
+      "probabilities": {
+        "English": 0.7650522589683533,
+        "Spanish": 0.04514263570308685,
+        "Finnish": 0.024688800796866417,
+        "Dutch": 0.1395745873451233,
+        "Polish": 0.025541700422763824
+      }
+    },
+    {
+      "token": "welcome",
+      "predicted_language": "English",
+      "confidence": 0.636193573474884,
+      "probabilities": {
+        "English": 0.636193573474884,
+        "Spanish": 0.20380374789237976,
+        "Finnish": 0.020572206005454063,
+        "Dutch": 0.08777894824743271,
+        "Polish": 0.05165153369307518
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\">english spanish mixed welcome</voice></speak>"
+}

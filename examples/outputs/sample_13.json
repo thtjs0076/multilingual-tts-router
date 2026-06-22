@@ -1,0 +1,47 @@
+{
+  "input_text": "fiesta del proyecto",
+  "sentence_language": "Spanish",
+  "sentence_confidence": 0.48653345306714374,
+  "locale": "es-ES",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "fiesta",
+      "predicted_language": "Spanish",
+      "confidence": 0.33927279710769653,
+      "probabilities": {
+        "English": 0.17471754550933838,
+        "Spanish": 0.33927279710769653,
+        "Finnish": 0.18044057488441467,
+        "Dutch": 0.1508011519908905,
+        "Polish": 0.15476800501346588
+      }
+    },
+    {
+      "token": "del",
+      "predicted_language": "Dutch",
+      "confidence": 0.32992538809776306,
+      "probabilities": {
+        "English": 0.258671373128891,
+        "Spanish": 0.15259799361228943,
+        "Finnish": 0.14149586856365204,
+        "Dutch": 0.32992538809776306,
+        "Polish": 0.1173093318939209
+      }
+    },
+    {
+      "token": "proyecto",
+      "predicted_language": "Spanish",
+      "confidence": 0.7904021739959717,
+      "probabilities": {
+        "English": 0.1872515082359314,
+        "Spanish": 0.7904021739959717,
+        "Finnish": 0.005872758571058512,
+        "Dutch": 0.012287838384509087,
+        "Polish": 0.004185637459158897
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\"><voice name=\"en-US-AvaMultilingualNeural\">fiesta <lang xml:lang=\"nl-NL\">del</lang> proyecto</voice></speak>"
+}

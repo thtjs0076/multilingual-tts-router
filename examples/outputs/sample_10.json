@@ -1,0 +1,47 @@
+{
+  "input_text": "project meeting today",
+  "sentence_language": "English",
+  "sentence_confidence": 0.4227343102296193,
+  "locale": "en-US",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "project",
+      "predicted_language": "English",
+      "confidence": 0.4998318552970886,
+      "probabilities": {
+        "English": 0.4998318552970886,
+        "Spanish": 0.1840207576751709,
+        "Finnish": 0.08962675929069519,
+        "Dutch": 0.15336020290851593,
+        "Polish": 0.07316042482852936
+      }
+    },
+    {
+      "token": "meeting",
+      "predicted_language": "English",
+      "confidence": 0.41284871101379395,
+      "probabilities": {
+        "English": 0.41284871101379395,
+        "Spanish": 0.027209220454096794,
+        "Finnish": 0.23963677883148193,
+        "Dutch": 0.2975682318210602,
+        "Polish": 0.022737037390470505
+      }
+    },
+    {
+      "token": "today",
+      "predicted_language": "English",
+      "confidence": 0.35552236437797546,
+      "probabilities": {
+        "English": 0.35552236437797546,
+        "Spanish": 0.2692849040031433,
+        "Finnish": 0.11911459267139435,
+        "Dutch": 0.08964718878269196,
+        "Polish": 0.16643092036247253
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\">project meeting today</voice></speak>"
+}

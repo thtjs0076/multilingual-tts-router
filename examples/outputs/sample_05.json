@@ -1,0 +1,47 @@
+{
+  "input_text": "buenos días, bienvenido",
+  "sentence_language": "Spanish",
+  "sentence_confidence": 0.9255417585372925,
+  "locale": "es-ES",
+  "recommended_voice": "es-ES-ElviraNeural",
+  "fallback_used": false,
+  "tokens": [
+    {
+      "token": "buenos",
+      "predicted_language": "Spanish",
+      "confidence": 0.8652916550636292,
+      "probabilities": {
+        "English": 0.10274893790483475,
+        "Spanish": 0.8652916550636292,
+        "Finnish": 0.010456498712301254,
+        "Dutch": 0.014725690707564354,
+        "Polish": 0.006777187343686819
+      }
+    },
+    {
+      "token": "días",
+      "predicted_language": "Spanish",
+      "confidence": 0.9672398567199707,
+      "probabilities": {
+        "English": 0.02398524433374405,
+        "Spanish": 0.9672398567199707,
+        "Finnish": 0.0015646168030798435,
+        "Dutch": 0.005620437674224377,
+        "Polish": 0.0015898655401542783
+      }
+    },
+    {
+      "token": "bienvenido",
+      "predicted_language": "Spanish",
+      "confidence": 0.9440937638282776,
+      "probabilities": {
+        "English": 0.007155056111514568,
+        "Spanish": 0.9440937638282776,
+        "Finnish": 0.016551293432712555,
+        "Dutch": 0.017068132758140564,
+        "Polish": 0.015131862834095955
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\"><voice name=\"es-ES-ElviraNeural\">buenos días bienvenido</voice></speak>"
+}

@@ -1,0 +1,59 @@
+{
+  "input_text": "Bienvenido a mi proyecto",
+  "sentence_language": "Spanish",
+  "sentence_confidence": 0.6017957925796509,
+  "locale": "es-ES",
+  "recommended_voice": "es-ES-ElviraNeural",
+  "fallback_used": false,
+  "tokens": [
+    {
+      "token": "bienvenido",
+      "predicted_language": "Spanish",
+      "confidence": 0.9440937638282776,
+      "probabilities": {
+        "English": 0.007155056111514568,
+        "Spanish": 0.9440937638282776,
+        "Finnish": 0.016551293432712555,
+        "Dutch": 0.017068132758140564,
+        "Polish": 0.015131862834095955
+      }
+    },
+    {
+      "token": "a",
+      "predicted_language": "Spanish",
+      "confidence": 0.4134557247161865,
+      "probabilities": {
+        "English": 0.14345422387123108,
+        "Spanish": 0.4134557247161865,
+        "Finnish": 0.1997406780719757,
+        "Dutch": 0.11385758221149445,
+        "Polish": 0.12949183583259583
+      }
+    },
+    {
+      "token": "mi",
+      "predicted_language": "Polish",
+      "confidence": 0.2592315077781677,
+      "probabilities": {
+        "English": 0.20806819200515747,
+        "Spanish": 0.12407013028860092,
+        "Finnish": 0.19771309196949005,
+        "Dutch": 0.21091701090335846,
+        "Polish": 0.2592315077781677
+      }
+    },
+    {
+      "token": "proyecto",
+      "predicted_language": "Spanish",
+      "confidence": 0.7904021739959717,
+      "probabilities": {
+        "English": 0.1872515082359314,
+        "Spanish": 0.7904021739959717,
+        "Finnish": 0.005872758571058512,
+        "Dutch": 0.012287838384509087,
+        "Polish": 0.004185637459158897
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\"><voice name=\"es-ES-ElviraNeural\">bienvenido a <lang xml:lang=\"pl-PL\">mi</lang> proyecto</voice></speak>"
+}

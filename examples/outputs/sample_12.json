@@ -1,0 +1,47 @@
+{
+  "input_text": "projekt wasser welt",
+  "sentence_language": "English",
+  "sentence_confidence": 0.49781670173009235,
+  "locale": "en-US",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "projekt",
+      "predicted_language": "Dutch",
+      "confidence": 0.3157464861869812,
+      "probabilities": {
+        "English": 0.2425316572189331,
+        "Spanish": 0.06565871834754944,
+        "Finnish": 0.19771526753902435,
+        "Dutch": 0.3157464861869812,
+        "Polish": 0.1783478558063507
+      }
+    },
+    {
+      "token": "wasser",
+      "predicted_language": "English",
+      "confidence": 0.562812864780426,
+      "probabilities": {
+        "English": 0.562812864780426,
+        "Spanish": 0.07451159507036209,
+        "Finnish": 0.049858398735523224,
+        "Dutch": 0.2701532244682312,
+        "Polish": 0.04266385734081268
+      }
+    },
+    {
+      "token": "welt",
+      "predicted_language": "English",
+      "confidence": 0.6148907542228699,
+      "probabilities": {
+        "English": 0.6148907542228699,
+        "Spanish": 0.05000101774930954,
+        "Finnish": 0.07098408043384552,
+        "Dutch": 0.18233202397823334,
+        "Polish": 0.08179214596748352
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"nl-NL\">projekt</lang> wasser welt</voice></speak>"
+}

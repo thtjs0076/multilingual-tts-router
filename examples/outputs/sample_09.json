@@ -1,0 +1,71 @@
+{
+  "input_text": "hola, este es mi proyecto",
+  "sentence_language": "Spanish",
+  "sentence_confidence": 0.41951473355293273,
+  "locale": "es-ES",
+  "recommended_voice": "en-US-AvaMultilingualNeural",
+  "fallback_used": true,
+  "tokens": [
+    {
+      "token": "hola",
+      "predicted_language": "Finnish",
+      "confidence": 0.25838059186935425,
+      "probabilities": {
+        "English": 0.21220549941062927,
+        "Spanish": 0.22728362679481506,
+        "Finnish": 0.25838059186935425,
+        "Dutch": 0.15563218295574188,
+        "Polish": 0.1464981585741043
+      }
+    },
+    {
+      "token": "este",
+      "predicted_language": "Spanish",
+      "confidence": 0.4061691462993622,
+      "probabilities": {
+        "English": 0.20346863567829132,
+        "Spanish": 0.4061691462993622,
+        "Finnish": 0.1299421787261963,
+        "Dutch": 0.12252352386713028,
+        "Polish": 0.1378965675830841
+      }
+    },
+    {
+      "token": "es",
+      "predicted_language": "Spanish",
+      "confidence": 0.38339024782180786,
+      "probabilities": {
+        "English": 0.18116779625415802,
+        "Spanish": 0.38339024782180786,
+        "Finnish": 0.16375601291656494,
+        "Dutch": 0.1846708208322525,
+        "Polish": 0.08701516687870026
+      }
+    },
+    {
+      "token": "mi",
+      "predicted_language": "Polish",
+      "confidence": 0.2592315077781677,
+      "probabilities": {
+        "English": 0.20806819200515747,
+        "Spanish": 0.12407013028860092,
+        "Finnish": 0.19771309196949005,
+        "Dutch": 0.21091701090335846,
+        "Polish": 0.2592315077781677
+      }
+    },
+    {
+      "token": "proyecto",
+      "predicted_language": "Spanish",
+      "confidence": 0.7904021739959717,
+      "probabilities": {
+        "English": 0.1872515082359314,
+        "Spanish": 0.7904021739959717,
+        "Finnish": 0.005872758571058512,
+        "Dutch": 0.012287838384509087,
+        "Polish": 0.004185637459158897
+      }
+    }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"es-ES\"><voice name=\"en-US-AvaMultilingualNeural\"><lang xml:lang=\"fi-FI\">hola</lang> este es <lang xml:lang=\"pl-PL\">mi</lang> proyecto</voice></speak>"
+}
