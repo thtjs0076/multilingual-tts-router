@@ -119,7 +119,10 @@ Runs all prepared examples and saves the results to `examples/outputs/`.
 ## Why I Made Certain Choices
 
 **Token-level instead of sentence-level ID**
-If you classify the whole sentence at once, you lose all the mixed-language signal. By predicting per token, you can tag individual words with `<lang>` in SSML — which means one voice can handle a sentence like `"mi proyecto is done"` without switching voices mid-sentence.
+If you classify the whole sentence at once, you lose all the mixed-language signal. The goal wasn't just to identify the language—it was to preserve pronunciation quality in multilingual TTS.\
+By predicting each token separately, I can wrap only the foreign-language words with `<lang>` tags in SSML. That allows the TTS engine to pronounce those words correctly while keeping a single, natural-sounding voice for the rest of the sentence.
+
+For example, one voice can naturally read `"mi proyecto is done"` without switching voices mid-sentence.
 
 **Confidence-based fallback**
 Words like `"a"`, `"mi"`, and `"to"` exist in multiple languages. When the model is uncertain, it's usually right to be uncertain — forcing a prediction in those cases just increases the chance of the wrong accent. The fallback at 0.60 means roughly 1 in 3 inputs goes to a safe multilingual voice instead of a potentially wrong language-specific one. The `"thuis in mijn project"` example above shows this working as intended.
